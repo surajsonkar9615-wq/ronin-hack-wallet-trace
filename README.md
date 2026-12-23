@@ -4,7 +4,10 @@
 On 23 March 2022, about 173,600 ETH and 25.5M USDC were stolen from the Ronin Bridge. This is my first attempt at tracing part of that money using Etherscan.
 
 ## Transactions I looked at
+## Transactions I looked at
+
 | Date (UTC) | Direction | Amount (ETH) | Counterparty | Tx |
+|---|---|---|---|---|
 | 2022-03-23 | In | 1.0569 | Binance 20 | [view](https://etherscan.io/tx/0xe0669bbaaa12cf5ecc682848ddc373a9b86e1351bccc01092b744099bf52a87d) |
 | 2022-03-23 | In | 173,600 | Ronin Bridge | [view](https://etherscan.io/tx/0xc28fad5e8d5e0ce6a2eaf67b6687be5d58113e16be590824d6cfa1a94467d0b7) |
 | 2022-05-03 | Out | 23,528.8 | 0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9 | [view](https://etherscan.io/tx/0xfd578594dfc23e8ec1403e79ab96cff14c4941b03bbd67674df925faecf32eec) |
