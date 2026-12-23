@@ -21,7 +21,7 @@ On 23 March 2022, about 173,600 ETH and 25.5M USDC were stolen from the Ronin Br
 
 ## What I have not traced yet
 - The 25.5M USDC
-- Outgoing transactions between 23 March and 3 May
+- Outgoing transactions between 23 March and 3 May 2022
 - Where the funds went after the two blocked addresses
 
 *Independent learning project using public data. It may contain errors.*
