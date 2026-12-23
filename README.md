@@ -4,7 +4,6 @@
 On 23 March 2022, about 173,600 ETH and 25.5M USDC were stolen from the Ronin Bridge. This is my first attempt at tracing part of that money using Etherscan.
 
 ## Transactions I looked at
-## Transactions I looked at
 
 | Date (UTC) | Direction | Amount (ETH) | Counterparty | Tx |
 |---|---|---|---|---|
@@ -15,11 +14,15 @@ On 23 March 2022, about 173,600 ETH and 25.5M USDC were stolen from the Ronin Br
 | 2023-03-17 | In | 100 | Euler Finance Exploiter 2 | [view](https://etherscan.io/tx/0x202a67d3a1d52e4dd5e1eebe49da511164b6e4a1ebe717dcf4674dd83a2bd457) |
 
 ## Red flags
+## Red flags
+- Wallet received about 1 ETH from a Binance address roughly 12 minutes before the theft
 - Very large outgoing transfers
 - Both receiving addresses are labelled "OFAC Blocked" on Etherscan (label seen today)
 - A transfer from another exploiter's wallet
 
 ## What I have not traced yet
-- Where the funds went after these two addresses
+- The 25.5M USDC
+- Outgoing transactions between 23 March and 3 May
+- Where the funds went after the two blocked addresses
 
 *Independent learning project using public data. It may contain errors.*
